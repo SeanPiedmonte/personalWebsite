@@ -10,7 +10,18 @@ export default function Experience() {
             <span className="timeline__period">{e.period}</span>
             <h3>{e.role}</h3>
             <p className="timeline__org">{e.org}</p>
-            <p>{e.detail}</p>
+            <ul className="timeline__points">
+              {e.points.map((point) => <li key={point}>{point}</li>)}
+            </ul>
+            {e.links && (
+              <ul className="timeline__links">
+                {e.links.map((l) => (
+                  <li key={l.href}>
+                    <a href={l.href} target="_blank" rel="noreferrer">{l.label} ↗</a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ol>

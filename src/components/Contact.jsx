@@ -11,7 +11,9 @@ export default function Contact() {
         </p>
         <div className="contact__actions">
           <a href={`mailto:${profile.email}`} className="btn btn--primary">{profile.email}</a>
-          <a href={profile.resumeUrl} className="btn btn--ghost" download>Download résumé</a>
+          {profile.resumeUrl && (
+            <a href={profile.resumeUrl} className="btn btn--ghost" download>Download résumé</a>
+          )}
         </div>
         <ul className="contact__socials">
           {profile.socials.map((s) => (

@@ -12,7 +12,7 @@ npm run dev
 ## Edit content
 
 All text, projects, experience and links live in [`src/data.js`](src/data.js).
-Put a `resume.pdf` in `public/` to enable the résumé download.
+The résumé download button serves `public/resume.pdf`; replace that file to update it.
 
 ## Write a blog post
 

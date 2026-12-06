@@ -224,7 +224,11 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
 .timeline__period { font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
 .timeline__item h3 { font-size: 1.25rem; margin-top: 4px; }
 .timeline__org { color: var(--text); font-weight: 500; margin: 4px 0 8px; }
-.timeline__item p:last-child { color: var(--muted); margin: 0; }
+.timeline__points { list-style: disc; margin: 0; padding-left: 1.1em; color: var(--muted); }
+.timeline__points li + li { margin-top: 6px; }
+.timeline__links { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.timeline__links a { font-family: var(--mono); font-size: 0.9rem; color: var(--accent); text-decoration: none; }
+.timeline__links a:hover { text-decoration: underline; }
 
 /* Projects */
 .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
@@ -239,14 +243,25 @@ h1, h2, h3 { line-height: 1.15; margin: 0; }
   text-decoration: none;
   transition: transform 0.2s, border-color 0.2s;
 }
-.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.card--link:hover { transform: translateY(-4px); border-color: var(--accent); }
 .card__top { display: flex; justify-content: space-between; margin-bottom: 18px; }
-.card__icon { font-family: var(--mono); color: var(--accent); font-weight: 600; }
+.card__icon { font-family: var(--mono); color: var(--accent); font-weight: 600; font-size: 0.9rem; }
 .card__arrow { color: var(--muted); transition: color 0.2s; }
-.card:hover .card__arrow { color: var(--accent); }
+.card__status { display: flex; align-items: center; gap: 10px; }
+.card__wip {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 1px 8px;
+}
+.card--link:hover .card__arrow { color: var(--accent); }
 .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
 .card p { color: var(--muted); margin: 0 0 20px; flex: 1; }
-.card__tags { list-style: none; padding: 0; margin: 0; display: flex; gap: 14px; }
+.card__tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .card__tags li { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
 .projects__more { margin-top: 32px; color: var(--muted); }
 .projects__more a { color: var(--accent); }

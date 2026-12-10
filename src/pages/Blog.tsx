@@ -1,6 +1,6 @@
 import { Link } from 'react-router'
-import { posts, formatDate } from '../blog.js'
-import usePageTitle from '../usePageTitle.js'
+import { posts, formatDate } from '../blog'
+import usePageTitle from '../usePageTitle'
 
 export default function Blog() {
   usePageTitle('Blog')

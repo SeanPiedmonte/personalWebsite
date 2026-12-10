@@ -1,7 +1,7 @@
-import Section from './Section.jsx'
-import { projects, profile } from '../data.js'
+import Section from './Section'
+import { projects, profile, type Project } from '../data'
 
-function Card({ project }) {
+function Card({ project }: { project: Project }) {
   const body = (
     <>
       <div className="card__top">

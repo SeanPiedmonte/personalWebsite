@@ -1,5 +1,5 @@
-import Section from './Section.jsx'
-import { experience } from '../data.js'
+import Section from './Section'
+import { experience } from '../data'
 
 export default function Experience() {
   return (

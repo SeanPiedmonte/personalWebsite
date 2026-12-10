@@ -1,5 +1,5 @@
-import Section from './Section.jsx'
-import { profile } from '../data.js'
+import Section from './Section'
+import { profile } from '../data'
 
 export default function Contact() {
   return (

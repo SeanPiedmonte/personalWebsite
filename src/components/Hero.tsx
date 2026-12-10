@@ -1,4 +1,4 @@
-import { profile } from '../data.js'
+import { profile } from '../data'
 
 export default function Hero() {
   return (

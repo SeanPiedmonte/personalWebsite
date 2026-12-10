@@ -9,9 +9,11 @@ npm install
 npm run dev
 ```
 
+The site is written in TypeScript. `npm run typecheck` checks types; `npm run build` runs the same check before building.
+
 ## Edit content
 
-All text, projects, experience and links live in [`src/data.js`](src/data.js).
+All text, projects, experience and links live in [`src/data.ts`](src/data.ts).
 The résumé download button serves `public/resume.pdf`; replace that file to update it.
 
 ## Write a blog post

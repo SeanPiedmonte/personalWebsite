@@ -1,5 +1,5 @@
-import Section from './Section.jsx'
-import { about, skills } from '../data.js'
+import Section from './Section'
+import { about, skills } from '../data'
 
 export default function About() {
   return (

@@ -1,10 +1,10 @@
 import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router'
-import Nav from './components/Nav.jsx'
-import Home from './pages/Home.jsx'
-import Blog from './pages/Blog.jsx'
-import Post from './pages/Post.jsx'
-import NotFound from './pages/NotFound.jsx'
+import Nav from './components/Nav'
+import Home from './pages/Home'
+import Blog from './pages/Blog'
+import Post from './pages/Post'
+import NotFound from './pages/NotFound'
 
 // Scroll to #section links (including from other pages), or to the top on page change.
 function ScrollManager() {

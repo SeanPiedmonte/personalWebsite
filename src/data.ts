@@ -1,6 +1,42 @@
 // All site content lives here, so updating the portfolio means editing this file only.
 
-export const profile = {
+export interface Link {
+  label: string
+  href: string
+}
+
+export interface Profile {
+  name: string
+  title: string
+  tagline: string
+  email: string
+  resumeUrl: string | null
+  socials: Link[]
+}
+
+export interface SkillGroup {
+  group: string
+  items: string[]
+}
+
+export interface ExperienceEntry {
+  role: string
+  org: string
+  period: string
+  points: string[]
+  links?: Link[]
+}
+
+export interface Project {
+  name: string
+  description: string
+  tags: string[]
+  href?: string
+  kind?: 'product'
+  wip?: boolean
+}
+
+export const profile: Profile = {
   name: 'Sean Piedmonte',
   title: 'Software Engineer',
   tagline: 'Software engineer at the Department of Defense and founder of NOQA Consulting, building web products, REST APIs and AI tooling.',
@@ -13,20 +49,20 @@ export const profile = {
   ],
 }
 
-export const about = [
+export const about: string[] = [
   'I’m a software engineer at the Department of Defense, where I build and maintain mission-critical systems: REST APIs in Go and C++ on AWS, and generative AI tooling including a retrieval-augmented generation architecture over internal documents.',
   'I’m also the founder of NOQA Consulting LLC, where I build and run web products in React and Django — PropBox, a CRM for plant sellers, and OneOnNoneInterviews, an asynchronous interview platform.',
   'I graduated from Miami University in 2023 with a B.S. in Software Engineering and a minor in Mathematics. Outside of work I like systems projects in C, C++ and Rust.',
 ]
 
-export const skills = [
+export const skills: SkillGroup[] = [
   { group: 'Languages', items: ['Go', 'C++', 'C', 'Python', 'JavaScript', 'Rust', 'Java', 'SQL'] },
   { group: 'Web', items: ['React', 'Django', 'Angular', 'Express', 'REST APIs', 'Stripe'] },
   { group: 'Cloud & data', items: ['AWS', 'Terraform', 'PostgreSQL', 'MySQL'] },
   { group: 'AI', items: ['RAG', 'LLMs', 'PyTorch'] },
 ]
 
-export const experience = [
+export const experience: ExperienceEntry[] = [
   {
     role: 'Founder',
     org: 'NOQA Consulting LLC',
@@ -74,7 +110,7 @@ export const experience = [
 
 // `href` is where the card links to; leave it out for projects with no public link.
 // `wip: true` adds a WIP badge to the card.
-export const projects = [
+export const projects: Project[] = [
   {
     name: 'PropBox',
     description: 'A CRM for businesses with large plant inventories: track stock, map sales and orders across selling sites, and take payment through Stripe checkout links.',

@@ -1,5 +1,5 @@
 import { Link } from 'react-router'
-import usePageTitle from '../usePageTitle.js'
+import usePageTitle from '../usePageTitle'
 
 export default function NotFound() {
   usePageTitle('Not found')

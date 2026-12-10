@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router'
-import { getPost, formatDate } from '../blog.js'
-import usePageTitle from '../usePageTitle.js'
-import NotFound from './NotFound.jsx'
+import { getPost, formatDate } from '../blog'
+import usePageTitle from '../usePageTitle'
+import NotFound from './NotFound'
 
 export default function Post() {
   const post = getPost(useParams().slug)
